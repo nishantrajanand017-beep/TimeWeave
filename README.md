@@ -22,22 +22,6 @@
 
 <div align="center">
 
-### Application Demo
-
-
-*An overview of the TimeWeave desktop experience.*
-
-### Watch the Full Video
-
-<a href="YOUR_VIDEO_LINK">
-  <img src="assets/video-thumbnail.png" alt="Watch TimeWeave Demo Video" width="75%"/>
-</a>
-
-<p><i>Click the thumbnail to watch the complete demonstration.</i></p>
-
-</div>
-
----
 
 ## 🌌 What is TimeWeave?
 
