@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-get-browser-events"
+description = "Enables the get_browser_events command without any pre-configured scope."
+commands.allow = ["get_browser_events"]
+
+[[permission]]
+identifier = "deny-get-browser-events"
+description = "Denies the get_browser_events command without any pre-configured scope."
+commands.deny = ["get_browser_events"]

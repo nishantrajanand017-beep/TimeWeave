@@ -1,0 +1,21 @@
+[package]
+name = "dtm-storage"
+description = "Local SQLite persistence (migrations, FTS5, repositories)."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+dtm-core.workspace = true
+dtm-privacy.workspace = true
+rusqlite.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,16 @@
+[package]
+name = "dtm-ai"
+description = "Local AI integration (Ollama), restricted to loopback endpoints."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+dtm-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

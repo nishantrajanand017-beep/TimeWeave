@@ -1,0 +1,115 @@
+[
+  {
+    "schema_version": 2,
+    "id": "fixture-0001",
+    "occurred_at": 0,
+    "source": "window",
+    "payload": {
+      "type": "app_focused",
+      "data": {
+        "app_id": "example.exe",
+        "app_name": "Example App",
+        "exe_path": "C:/example/example.exe",
+        "title": "Example Window Title"
+      }
+    }
+  },
+  {
+    "schema_version": 2,
+    "id": "fixture-0002",
+    "occurred_at": 1000,
+    "source": "window",
+    "payload": {
+      "type": "window_title_changed",
+      "data": { "app_id": "example.exe", "title": "Another Example Title" }
+    }
+  },
+  {
+    "schema_version": 2,
+    "id": "fixture-0003",
+    "occurred_at": 1500,
+    "source": "window",
+    "payload": {
+      "type": "app_started",
+      "data": { "app_id": "example.exe", "app_name": "Example App" }
+    }
+  },
+  {
+    "schema_version": 2,
+    "id": "fixture-0004",
+    "occurred_at": 1800,
+    "source": "window",
+    "payload": { "type": "app_closed", "data": { "app_id": "example.exe" } }
+  },
+  {
+    "schema_version": 2,
+    "id": "fixture-0005",
+    "occurred_at": 2000,
+    "source": "file_system",
+    "payload": {
+      "type": "file_changed",
+      "data": {
+        "path": "C:/example/new-name.txt",
+        "change": "renamed",
+        "previous_path": "C:/example/old-name.txt"
+      }
+    }
+  },
+  {
+    "schema_version": 2,
+    "id": "fixture-0006",
+    "occurred_at": 3000,
+    "source": "screenshot",
+    "payload": { "type": "screenshot_captured", "data": { "screenshot_id": "fixture-shot" } }
+  },
+  {
+    "schema_version": 2,
+    "id": "fixture-0007",
+    "occurred_at": 4000,
+    "source": "git",
+    "payload": {
+      "type": "git_commit",
+      "data": {
+        "repository": "C:/example/repo",
+        "branch": "main",
+        "commit": "0000000000000000000000000000000000000000",
+        "committed_at": 3500,
+        "summary": "Example commit summary"
+      }
+    }
+  },
+  {
+    "schema_version": 2,
+    "id": "fixture-0008",
+    "occurred_at": 4500,
+    "source": "git",
+    "payload": {
+      "type": "git_branch_changed",
+      "data": { "repository": "C:/example/repo", "branch": "example-branch" }
+    }
+  },
+  {
+    "schema_version": 2,
+    "id": "fixture-0009",
+    "occurred_at": 5000,
+    "source": "browser",
+    "payload": {
+      "type": "browser_visit",
+      "data": { "url": "https://example.com/", "title": "Example Domain" }
+    }
+  },
+  {
+    "schema_version": 2,
+    "id": "fixture-0010",
+    "occurred_at": 6000,
+    "source": "system",
+    "payload": { "type": "capture_state_changed", "data": { "state": "paused" } }
+  },
+  {
+    "schema_version": 2,
+    "id": "fixture-0011",
+    "occurred_at": 7000,
+    "source": "system",
+    "payload": { "type": "idle_state_changed", "data": { "idle": true } }
+  }
+]

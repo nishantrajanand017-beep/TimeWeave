@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-get-activities"
+description = "Enables the get_activities command without any pre-configured scope."
+commands.allow = ["get_activities"]
+
+[[permission]]
+identifier = "deny-get-activities"
+description = "Denies the get_activities command without any pre-configured scope."
+commands.deny = ["get_activities"]

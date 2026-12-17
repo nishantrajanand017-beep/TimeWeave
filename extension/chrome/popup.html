@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Digital Time Machine</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>Digital Time Machine</header>
+    <p id="state" class="state" data-tone="off">Checking…</p>
+    <p id="detail" class="detail"></p>
+    <button id="toggle" type="button">Pause</button>
+    <p class="note">
+      Only the address (without query string) and title of pages in normal windows are sent to the
+      app on this computer. Incognito windows are never included.
+    </p>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

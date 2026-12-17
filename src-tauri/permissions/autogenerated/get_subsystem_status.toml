@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-get-subsystem-status"
+description = "Enables the get_subsystem_status command without any pre-configured scope."
+commands.allow = ["get_subsystem_status"]
+
+[[permission]]
+identifier = "deny-get-subsystem-status"
+description = "Denies the get_subsystem_status command without any pre-configured scope."
+commands.deny = ["get_subsystem_status"]

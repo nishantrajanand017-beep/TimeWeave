@@ -1,0 +1,65 @@
+:root {
+  color-scheme: dark;
+  font:
+    13px "Segoe UI",
+    system-ui,
+    sans-serif;
+}
+body {
+  width: 280px;
+  margin: 0;
+  padding: 12px;
+  background: #161719;
+  color: #e6e7e9;
+}
+header {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.state {
+  margin: 0;
+  padding-left: 14px;
+  position: relative;
+}
+.state::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 5px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #6b6f77;
+}
+.state[data-tone="ok"]::before {
+  background: #5fb37f;
+}
+.state[data-tone="paused"]::before {
+  background: #d4a64a;
+}
+.state[data-tone="error"]::before {
+  background: #e5675f;
+}
+.detail,
+.note {
+  color: #9a9ea6;
+  margin: 4px 0 10px;
+}
+.note {
+  font-size: 11px;
+  border-top: 1px solid #2a2c31;
+  padding-top: 8px;
+  margin-bottom: 0;
+}
+button {
+  background: #1b1c1f;
+  color: #e6e7e9;
+  border: 1px solid #363940;
+  border-radius: 4px;
+  padding: 4px 12px;
+  font: inherit;
+  cursor: pointer;
+}
+button:hover {
+  border-color: #5b8def;
+}

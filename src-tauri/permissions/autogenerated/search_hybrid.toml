@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-search-hybrid"
+description = "Enables the search_hybrid command without any pre-configured scope."
+commands.allow = ["search_hybrid"]
+
+[[permission]]
+identifier = "deny-search-hybrid"
+description = "Denies the search_hybrid command without any pre-configured scope."
+commands.deny = ["search_hybrid"]

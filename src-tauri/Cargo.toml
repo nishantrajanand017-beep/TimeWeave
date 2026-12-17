@@ -1,0 +1,38 @@
+[package]
+name = "digital-time-machine"
+description = "Digital Time Machine desktop application (Tauri shell)."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+default-run = "digital-time-machine"
+
+[lib]
+# The `_lib` suffix avoids a Windows name clash between the lib and bin targets.
+name = "dtm_app_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build.workspace = true
+
+[dependencies]
+dtm-core.workspace = true
+dtm-platform.workspace = true
+dtm-privacy.workspace = true
+dtm-capture.workspace = true
+dtm-search.workspace = true
+dtm-browser.workspace = true
+dtm-runtime.workspace = true
+dtm-storage.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tauri.workspace = true
+tauri-plugin-dialog.workspace = true
+tauri-plugin-single-instance.workspace = true
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

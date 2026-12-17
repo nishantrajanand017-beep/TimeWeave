@@ -1,0 +1,20 @@
+[package]
+name = "dtm-screenshot"
+description = "User-initiated screenshot capture (never automatic)."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+dtm-core.workspace = true
+dtm-platform.workspace = true
+png.workspace = true
+serde.workspace = true
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true

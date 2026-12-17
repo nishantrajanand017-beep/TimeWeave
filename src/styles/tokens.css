@@ -1,0 +1,40 @@
+/* Design tokens. Keep the palette small; prefer borders over shadows. */
+:root {
+  color-scheme: dark;
+
+  --bg: #161719;
+  --surface: #1b1c1f;
+  --surface-raised: #202226;
+  --border: #2a2c31;
+  --border-strong: #363940;
+
+  --text: #e6e7e9;
+  --text-muted: #9a9ea6;
+  --text-faint: #6b6f77;
+
+  --accent: #5b8def;
+  --accent-muted: rgb(91 141 239 / 14%);
+  --danger: #e5675f;
+  --success: #5fb37f;
+  --warning: #d4a64a;
+
+  --font-sans: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, "Inter", sans-serif;
+  --font-mono: "Cascadia Mono", "SF Mono", Consolas, ui-monospace, monospace;
+
+  --text-xs: 11px;
+  --text-sm: 12px;
+  --text-md: 13px;
+  --text-lg: 15px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+
+  --radius: 4px;
+  --sidebar-width: 208px;
+  --statusbar-height: 26px;
+  --lane-label-width: 112px;
+}

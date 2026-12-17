@@ -1,0 +1,27 @@
+[package]
+name = "dtm-runtime"
+description = "Application service layer: wires storage, capture and processing; validates every request."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+dtm-ai.workspace = true
+dtm-browser.workspace = true
+dtm-core.workspace = true
+dtm-platform.workspace = true
+dtm-privacy.workspace = true
+dtm-capture.workspace = true
+dtm-processing.workspace = true
+dtm-screenshot.workspace = true
+dtm-storage.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+
+[lints]
+workspace = true

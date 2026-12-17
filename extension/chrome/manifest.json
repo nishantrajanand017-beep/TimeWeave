@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Digital Time Machine",
+  "version": "0.2.0",
+  "description": "Sends the address and title of pages you visit to the Digital Time Machine app on this computer. Nothing leaves your computer.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAnwK9eugkzOuzQ2t+7l2BCOHhnLW6LlhK3oPN+YtHAPHyDhDWBFtNS+tl2poaHVtRT0zfnDIrVKzdy7+vnYTlEU3kWypaqHvzPGUUaWMSvbZY5Z4I3fcPH57DLnjzwKwx2ze0gUSfqhWHwn9uyv2W1TZPdfYJcZhNeSmtEZsPmkbHDrC/51bjaQOBth46rBFjT41JiPspIk9K0Q+1lGabxwud974RpFZTXzErLkw8aEJqZUWuERfECWFmpq/UcQgIgSMnDZjkO+VYpcSrXq+aUFUC3QJcVocBkV90QpWO2BcnfItIqXtrU51pwtRsidrKysBVLvXNRM1W56FfElW9IwIDAQAB",
+  "minimum_chrome_version": "116",
+  "permissions": ["tabs", "nativeMessaging", "storage"],
+  "incognito": "not_allowed",
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": { "default_title": "Digital Time Machine", "default_popup": "popup.html" },
+  "content_security_policy": { "extension_pages": "script-src 'self'; object-src 'none'" }
+}

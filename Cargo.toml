@@ -1,0 +1,65 @@
+[workspace]
+resolver = "3"
+members = ["src-tauri", "crates/*"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.91"
+license = "UNLICENSED"
+publish = false
+
+[workspace.dependencies]
+# Internal crates
+dtm-core = { path = "crates/core" }
+dtm-platform = { path = "crates/platform" }
+dtm-privacy = { path = "crates/privacy" }
+dtm-capture = { path = "crates/capture" }
+dtm-processing = { path = "crates/processing" }
+dtm-storage = { path = "crates/storage" }
+dtm-runtime = { path = "crates/runtime" }
+dtm-search = { path = "crates/search" }
+dtm-browser = { path = "crates/browser" }
+dtm-screenshot = { path = "crates/screenshot" }
+dtm-ai = { path = "crates/ai" }
+
+# External crates — keep this list short and justified (see DEVELOPMENT.md).
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+tauri = { version = "2", features = [] }
+tauri-build = { version = "2", features = [] }
+tauri-plugin-dialog = "2.8"
+tauri-plugin-single-instance = "2.5"
+rusqlite = { version = "0.44", features = ["bundled"] }
+notify = { version = "9", default-features = false }
+windows-sys = "0.61"
+tempfile = "3"
+png = "0.18"
+
+[workspace.lints.rust]
+unsafe_code = "deny"
+missing_debug_implementations = "warn"
+unused_must_use = "deny"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+module_name_repetitions = "allow"
+must_use_candidate = "allow"
+missing_errors_doc = "allow"
+unwrap_used = "warn"
+expect_used = "warn"
+dbg_macro = "warn"
+print_stdout = "warn"
+todo = "warn"
+# `assert!(v.is_empty())` reads better in tests than `assert_eq!` against a
+# typed empty array, which is what this (new, pedantic) lint suggests.
+assert_is_empty = "allow"
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+panic = "abort"
+strip = true

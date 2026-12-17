@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-rebuild-ai-index"
+description = "Enables the rebuild_ai_index command without any pre-configured scope."
+commands.allow = ["rebuild_ai_index"]
+
+[[permission]]
+identifier = "deny-rebuild-ai-index"
+description = "Denies the rebuild_ai_index command without any pre-configured scope."
+commands.deny = ["rebuild_ai_index"]
