@@ -8,7 +8,7 @@
 
 <br/>
 
-<img src="assets/timeweave-logo.png" alt="TimeWeave Logo" width="180"/>
+
 
 <br/>
 
@@ -24,7 +24,6 @@
 
 ### Application Demo
 
-<img src="assets/demo.gif" alt="TimeWeave Application Demo" width="90%"/>
 
 *An overview of the TimeWeave desktop experience.*
 
