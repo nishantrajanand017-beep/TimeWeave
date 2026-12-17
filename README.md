@@ -1,4 +1,4 @@
-&#x20;\<div align="center">
+ <div align="center">
 
 # ⏳ TimeWeave
 
@@ -6,52 +6,37 @@
 
 **A local-first desktop activity memory system that helps you understand, revisit, and explore your digital journey.**
 
-\<br/>
+<br/>
 
-\<!-- Replace with your actual logo -->
+<img src="assets/timeweave-logo.png" alt="TimeWeave Logo" width="180"/>
 
-\<img src="assets/timeweave-logo.png" alt="TimeWeave Logo" width="180"/>
-
-\<br/>
-
-
-
-\
-
-
-\<br/>
+<br/>
 
 **Created by [Nishant Raj Anand](https://github.com/nishantrajanand017-beep)**
 
-\</div>
+</div>
 
 ---
 
 ## 🎬 See TimeWeave in Action
 
-\<div align="center">
+<div align="center">
 
 ### Application Demo
 
-\<!-- Replace this GIF with your actual application demo -->
-
-\<img src="assets/demo.gif" alt="TimeWeave Application Demo" width="90%"/>
-
-\<br/>
+<img src="assets/demo.gif" alt="TimeWeave Application Demo" width="90%"/>
 
 *An overview of the TimeWeave desktop experience.*
 
 ### Watch the Full Video
 
-\<!-- Replace the URL with your YouTube video or hosted MP4 -->
+<a href="YOUR_VIDEO_LINK">
+  <img src="assets/video-thumbnail.png" alt="Watch TimeWeave Demo Video" width="75%"/>
+</a>
 
-\<a href="YOUR_VIDEO_LINK">
-&#x20; \<img src="assets/video-thumbnail.png" alt="Watch TimeWeave Demo Video" width="75%"/>
-\</a>
+<p><i>Click the thumbnail to watch the complete demonstration.</i></p>
 
-\<p>\<i>Click the thumbnail to watch the complete demonstration.\</i>\</p>
-
-\</div>
+</div>
 
 ---
 
@@ -122,7 +107,7 @@ Understand your digital activity through visual representations.
 
 Explore connections between different parts of your digital activity.
 
-The Knowledge Graph is designed to represent relationships between:
+The Knowledge Graph represents relationships between:
 
 - Applications
 - Browser pages and domains
@@ -135,7 +120,7 @@ Explore connections using an interactive graph with zooming, panning, node selec
 
 ### 7. Local AI and Digital Memory
 
-The planned AI layer is designed to make your activity history easier to understand.
+The AI layer is designed to make your activity history easier to understand.
 
 It aims to support:
 
@@ -151,39 +136,37 @@ AI processing is intended to use local inference rather than external AI APIs.
 
 ## 🖥️ Application Preview
 
-\<div align="center">
+<div align="center">
 
 ### Dashboard
 
-\<img src="assets/dashboard.gif" alt="TimeWeave Dashboard" width="90%"/>
+<img src="assets/dashboard.gif" alt="TimeWeave Dashboard" width="90%"/>
 
 ### Activity Timeline
 
-\<img src="assets/timeline.gif" alt="Activity Timeline" width="90%"/>
+<img src="assets/timeline.gif" alt="Activity Timeline" width="90%"/>
 
 ### Visual Analytics
 
-\<img src="assets/analytics.gif" alt="Visual Analytics Dashboard" width="90%"/>
+<img src="assets/analytics.gif" alt="Visual Analytics Dashboard" width="90%"/>
 
 ### Knowledge Graph
 
-\<img src="assets/knowledge-graph.gif" alt="Interactive Knowledge Graph" width="90%"/>
+<img src="assets/knowledge-graph.gif" alt="Interactive Knowledge Graph" width="90%"/>
 
-\</div>
-
-*Replace these preview files with actual application recordings.*
+</div>
 
 ---
 
 ## 🧠 Why TimeWeave?
 
-| Traditional Activity History                   | TimeWeave                 |
-| ---------------------------------------------- | ------------------------- |
-| Scattered activity records                     | Unified activity history  |
-| Difficult to revisit past work                 | Searchable digital memory |
-| Limited visual exploration                     | Timeline and analytics    |
-| Isolated activity information                  | Connected knowledge graph |
-| Depends on external services in many workflows | Local-first architecture  |
+| Traditional Activity History | TimeWeave |
+|---|---|
+| Scattered activity records | Unified activity history |
+| Difficult to revisit past work | Searchable digital memory |
+| Limited visual exploration | Timeline and analytics |
+| Isolated activity information | Connected knowledge graph |
+| Dependence on external services in many workflows | Local-first architecture |
 
 ---
 
@@ -224,19 +207,19 @@ TimeWeave uses a modular architecture built around a Rust backend, React fronten
 
 ### Technology Stack
 
-| Technology         | Purpose                              |
-| ------------------ | ------------------------------------ |
-| Rust               | Core backend and activity processing |
-| Tauri 2            | Native desktop application           |
-| React              | Frontend interface                   |
-| TypeScript         | Type-safe frontend development       |
-| Vite               | Frontend build tooling               |
-| SQLite             | Local activity storage               |
-| SQLite FTS5        | Full-text search                     |
-| Ollama             | Local AI inference                   |
-| Chrome Manifest V3 | Browser integration                  |
-| Vitest             | Frontend testing                     |
-| Cargo              | Rust workspace and builds            |
+| Technology | Purpose |
+|---|---|
+| Rust | Core backend and activity processing |
+| Tauri 2 | Native desktop application |
+| React | Frontend interface |
+| TypeScript | Type-safe frontend development |
+| Vite | Frontend build tooling |
+| SQLite | Local activity storage |
+| SQLite FTS5 | Full-text search |
+| Ollama | Local AI inference |
+| Chrome Manifest V3 | Browser integration |
+| Vitest | Frontend testing |
+| Cargo | Rust workspace and builds |
 
 ---
 
@@ -395,7 +378,7 @@ You should be able to explore your own digital history and find the answer.
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ## 👨‍💻 About the Developer
 
@@ -403,11 +386,11 @@ You should be able to explore your own digital history and find the answer.
 
 **Creator and Developer of TimeWeave**
 
-
+[![GitHub](https://img.shields.io/badge/GitHub-nishantrajanand017--beep-181717?style=for-the-badge&logo=github)](https://github.com/nishantrajanand017-beep)
 
 [Explore the TimeWeave Repository](https://github.com/nishantrajanand017-beep/TimeWeave)
 
-\<br/>
+<br/>
 
 *Designed to remember your digital journey.*
 
@@ -415,4 +398,4 @@ You should be able to explore your own digital history and find the answer.
 
 **Your Digital Life. Remembered.**
 
-\</div>
+</div>
